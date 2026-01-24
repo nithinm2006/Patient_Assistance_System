@@ -2,13 +2,13 @@
 #include <WebServer.h>
 
 /* ================= WIFI CREDENTIALS ================= */
-const char* ssid = "realme narzo 30";
-const char* password = "nithin123";
+const char* ssid = "Your SSID";
+const char* password = "Your Password";
 
 /* ================= SMS API DETAILS ================= */
 const char* apiKey = "Mp5pSfa6N7FU";          // Your CircuitDigest API key
 const char* templateID = "103";              // Template ID
-const char* mobileNumber = "919447858327";   // 91XXXXXXXXXX
+const char* mobileNumber = "91XXXXXXXXXX";   // 91XXXXXXXXXX
 
 /* ================= PIN DEFINITIONS ================= */
 #define JOY_X   34
